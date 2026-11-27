@@ -1,0 +1,1 @@
+A visible file that should be kept.
